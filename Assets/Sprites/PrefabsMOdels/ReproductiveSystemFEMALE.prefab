@@ -1,0 +1,413 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &6194320016403635257
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -117.56532
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 72.12653
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      propertyPath: m_Name
+      value: ReproductiveSystemFEMALE
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -24230452667385897, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 312330861281707818}
+    - targetCorrespondingSourceObject: {fileID: -24230452667385897, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8382747954415445926}
+    - targetCorrespondingSourceObject: {fileID: 183213188951385920, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8293501470912542851}
+    - targetCorrespondingSourceObject: {fileID: 183213188951385920, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 882156338199128635}
+    - targetCorrespondingSourceObject: {fileID: 8635113353685853722, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7983409427836603040}
+    - targetCorrespondingSourceObject: {fileID: 8635113353685853722, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2243136641621080213}
+    - targetCorrespondingSourceObject: {fileID: 6138653382638889014, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6784700880334695868}
+    - targetCorrespondingSourceObject: {fileID: 6138653382638889014, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1231534826848682364}
+    - targetCorrespondingSourceObject: {fileID: -8663100262570653253, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1777199332574474806}
+    - targetCorrespondingSourceObject: {fileID: -8663100262570653253, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2564382714314900874}
+    - targetCorrespondingSourceObject: {fileID: 3314862492130788440, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6643410123805558926}
+    - targetCorrespondingSourceObject: {fileID: 3314862492130788440, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3683073261956865077}
+    - targetCorrespondingSourceObject: {fileID: 7817343835173304415, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2794723457523877525}
+    - targetCorrespondingSourceObject: {fileID: 7817343835173304415, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9048633533132642306}
+  m_SourcePrefab: {fileID: 100100000, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+--- !u!1 &55808488653485071 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6138653382638889014, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+  m_PrefabInstance: {fileID: 6194320016403635257}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &6784700880334695868
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 55808488653485071}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -4614665560495906416, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+--- !u!114 &1231534826848682364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 55808488653485071}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Ovaries
+  description: 'The ovaries are small, oval-shaped organs that make eggs and female
+    hormones like estrogen and progesterone.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &2459159890975390243 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8635113353685853722, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+  m_PrefabInstance: {fileID: 6194320016403635257}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &7983409427836603040
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2459159890975390243}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1875964216045873314, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+--- !u!114 &2243136641621080213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2459159890975390243}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Ovarian Ligament
+  description: 'The ovarian ligament is a band of tissue that holds each ovary in
+    place and connects it to the uterus.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &3053246708887055342 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -24230452667385897, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+  m_PrefabInstance: {fileID: 6194320016403635257}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &312330861281707818
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3053246708887055342}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6854247959288453765, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+--- !u!114 &8382747954415445926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3053246708887055342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Anus
+  description: The anus is the opening at the end of the digestive tract where waste
+    leaves the body.
+  highlightMaterial: {fileID: 0}
+--- !u!1 &4146247287264027750 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7817343835173304415, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+  m_PrefabInstance: {fileID: 6194320016403635257}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &2794723457523877525
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4146247287264027750}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 7672134953884059144, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+--- !u!114 &9048633533132642306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4146247287264027750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Vagina
+  description: 'he vagina is a muscular tube that connects the uterus to the outside
+    of the body. It allows menstrual blood to leave the body and is part of the birth
+    canal.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &5922472145777497474 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8663100262570653253, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+  m_PrefabInstance: {fileID: 6194320016403635257}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &1777199332574474806
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5922472145777497474}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2095475452655440390, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+--- !u!114 &2564382714314900874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5922472145777497474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Rectum
+  description: 'The rectum is the last part of the large intestine that stores waste
+    until it leaves the body.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &6303986493522819961 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 183213188951385920, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+  m_PrefabInstance: {fileID: 6194320016403635257}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &8293501470912542851
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6303986493522819961}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7268521880797884308, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+--- !u!114 &882156338199128635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6303986493522819961}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Fallopian Tube
+  description: ' The fallopian tubes are two thin tubes that carry eggs from the
+    ovaries to the uterus. Fertilization of the egg by sperm usually happens here.'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &8932437840284637281 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3314862492130788440, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+  m_PrefabInstance: {fileID: 6194320016403635257}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &6643410123805558926
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8932437840284637281}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -3203162171942116187, guid: 302bcb3fa99340d48a7ac90d9d331f85, type: 3}
+--- !u!114 &3683073261956865077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8932437840284637281}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Uterus
+  description: 'The uterus is a hollow, pear-shaped organ where a fertilized egg
+    can grow into a baby. It also helps support the reproductive system.
+
+'
+  highlightMaterial: {fileID: 0}

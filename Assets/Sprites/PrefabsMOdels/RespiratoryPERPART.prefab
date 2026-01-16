@@ -1,0 +1,466 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &759020008991319607
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -117.56532
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 72.12653
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      propertyPath: m_Name
+      value: RespiratoryPERPART
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -7497491931254072169, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6064011352813627578}
+    - targetCorrespondingSourceObject: {fileID: -7497491931254072169, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2166465370343814875}
+    - targetCorrespondingSourceObject: {fileID: 2462201629301233678, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8646776626244612104}
+    - targetCorrespondingSourceObject: {fileID: 2462201629301233678, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1076626027106768169}
+    - targetCorrespondingSourceObject: {fileID: 1661595196088186500, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5224718397134453245}
+    - targetCorrespondingSourceObject: {fileID: 1661595196088186500, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8281700680349408698}
+    - targetCorrespondingSourceObject: {fileID: -732186272514022480, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5572691943865830303}
+    - targetCorrespondingSourceObject: {fileID: -732186272514022480, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4786767460421645606}
+    - targetCorrespondingSourceObject: {fileID: 7893121162816220742, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7960660179072392546}
+    - targetCorrespondingSourceObject: {fileID: 7893121162816220742, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7584566127435236971}
+    - targetCorrespondingSourceObject: {fileID: 5695361479046979482, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7843174825764504107}
+    - targetCorrespondingSourceObject: {fileID: 5695361479046979482, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2250155723872807608}
+    - targetCorrespondingSourceObject: {fileID: 7706891971482708297, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4744981122433165881}
+    - targetCorrespondingSourceObject: {fileID: 7706891971482708297, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5217709208172044825}
+    - targetCorrespondingSourceObject: {fileID: 8464085668064294825, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5344405289547766736}
+    - targetCorrespondingSourceObject: {fileID: 8464085668064294825, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2020750452837249720}
+  m_SourcePrefab: {fileID: 100100000, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+--- !u!1 &2124320661310093984 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7497491931254072169, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+  m_PrefabInstance: {fileID: 759020008991319607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &6064011352813627578
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2124320661310093984}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7957027202121086554, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+--- !u!114 &2166465370343814875
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2124320661310093984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Bronchi
+  description: The bronchi are two large tubes that branch from the trachea into
+    each lung. They carry air deeper into the lungs so oxygen can reach all parts.
+  highlightMaterial: {fileID: 0}
+--- !u!1 &2127872396789780659 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1661595196088186500, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+  m_PrefabInstance: {fileID: 759020008991319607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5224718397134453245
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2127872396789780659}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2264347761517497466, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+--- !u!114 &8281700680349408698
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2127872396789780659}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Larynx
+  description: 'The larynx is at the top of the windpipe. It helps you make sounds
+    when you talk or sing and closes during swallowing to protect the airway.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &2928443646438293049 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2462201629301233678, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+  m_PrefabInstance: {fileID: 759020008991319607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &8646776626244612104
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2928443646438293049}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7837386145218622948, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+--- !u!114 &1076626027106768169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2928443646438293049}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Bronchus
+  description: 'Each bronchus is one of the main branches of the trachea. It leads
+    air into one lung and divides into smaller tubes called bronchioles.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &5008400509260708269 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5695361479046979482, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+  m_PrefabInstance: {fileID: 759020008991319607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &7843174825764504107
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5008400509260708269}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2845884425961997125, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+--- !u!114 &2250155723872807608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5008400509260708269}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Oral Cavity
+  description: 'The oral cavity is your mouth. It can also bring air into the respiratory
+    system, especially when you breathe heavily or during exercise.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &6952702161811541886 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7706891971482708297, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+  m_PrefabInstance: {fileID: 759020008991319607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &4744981122433165881
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6952702161811541886}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -550188484420753941, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+--- !u!114 &5217709208172044825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6952702161811541886}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Pharynx
+  description: 'The pharynx is the passage that carries air from the nose and mouth
+    down to the larynx. It also helps food and liquids move safely to the esophagus.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &7422331643560462449 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7893121162816220742, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+  m_PrefabInstance: {fileID: 759020008991319607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &7960660179072392546
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7422331643560462449}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3964037114381068014, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+--- !u!114 &7584566127435236971
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7422331643560462449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Nasal Cavity
+  description: 'The nasal cavity is the space inside your nose. It warms, filters,
+    and moistens the air you breathe, keeping dust and germs out of your lungs.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &9177866393829574023 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -732186272514022480, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+  m_PrefabInstance: {fileID: 759020008991319607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5572691943865830303
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9177866393829574023}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2021327647428232212, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+--- !u!114 &4786767460421645606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9177866393829574023}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Lungs
+  description: 'The lungs are the main organs of the respiratory system. They hold
+    the bronchi, bronchioles, and tiny air sacs called alveoli where oxygen enters
+    the blood and carbon dioxide leaves.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &9223070492370735518 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8464085668064294825, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+  m_PrefabInstance: {fileID: 759020008991319607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5344405289547766736
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9223070492370735518}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -3106253667766596773, guid: 1fa2525991fb3ef4899221a57562570e, type: 3}
+--- !u!114 &2020750452837249720
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9223070492370735518}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Trachea
+  description: 'The trachea is a tube that carries air from the larynx down into
+    the lungs. Its rings of cartilage keep it open so air can flow freely.
+
+'
+  highlightMaterial: {fileID: 0}

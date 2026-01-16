@@ -1,0 +1,1112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8207883359978371039
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -117.56532
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 72.12653
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      propertyPath: m_Name
+      value: DigestivePERPART
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -24230452667385897, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1145811608176171619}
+    - targetCorrespondingSourceObject: {fileID: -24230452667385897, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1916605873844557760}
+    - targetCorrespondingSourceObject: {fileID: 5953100513279842734, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7812764481687062413}
+    - targetCorrespondingSourceObject: {fileID: 5953100513279842734, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5933180081951579088}
+    - targetCorrespondingSourceObject: {fileID: 7042994778140337438, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1067230576004972793}
+    - targetCorrespondingSourceObject: {fileID: 7042994778140337438, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9173963746299667839}
+    - targetCorrespondingSourceObject: {fileID: 6217263463234441217, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 501722098806441685}
+    - targetCorrespondingSourceObject: {fileID: 6217263463234441217, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6274227496312236323}
+    - targetCorrespondingSourceObject: {fileID: 1336810056385053015, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9072627452562343460}
+    - targetCorrespondingSourceObject: {fileID: 1336810056385053015, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8340340411766327274}
+    - targetCorrespondingSourceObject: {fileID: -4515601957944890205, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4560075304771320588}
+    - targetCorrespondingSourceObject: {fileID: -4515601957944890205, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2853236529876524802}
+    - targetCorrespondingSourceObject: {fileID: 3360940233925155765, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3882048157046639590}
+    - targetCorrespondingSourceObject: {fileID: 3360940233925155765, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4803494848991715440}
+    - targetCorrespondingSourceObject: {fileID: 6601500543465397558, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3397206358243827091}
+    - targetCorrespondingSourceObject: {fileID: 6601500543465397558, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6889495785655546763}
+    - targetCorrespondingSourceObject: {fileID: 8258466855068972492, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6830517390576553562}
+    - targetCorrespondingSourceObject: {fileID: 8258466855068972492, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3421429993785001049}
+    - targetCorrespondingSourceObject: {fileID: 3119220465844039303, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3153473980174497146}
+    - targetCorrespondingSourceObject: {fileID: 3119220465844039303, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8966669950774459053}
+    - targetCorrespondingSourceObject: {fileID: 3284593546035514694, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2340573666759483209}
+    - targetCorrespondingSourceObject: {fileID: 3284593546035514694, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 680649512260435610}
+    - targetCorrespondingSourceObject: {fileID: 7706891971482708297, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7511268807505021973}
+    - targetCorrespondingSourceObject: {fileID: 7706891971482708297, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6745139275753148093}
+    - targetCorrespondingSourceObject: {fileID: 1082728173825105877, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8264578600654021228}
+    - targetCorrespondingSourceObject: {fileID: 1082728173825105877, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7543191099655483443}
+    - targetCorrespondingSourceObject: {fileID: -7632916032536480230, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2602534633760356378}
+    - targetCorrespondingSourceObject: {fileID: -7632916032536480230, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1222350945119564319}
+    - targetCorrespondingSourceObject: {fileID: 2517548005174987721, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6984201591541630745}
+    - targetCorrespondingSourceObject: {fileID: 2517548005174987721, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7929614987049474812}
+    - targetCorrespondingSourceObject: {fileID: 5344747820333569195, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1152078435461673519}
+    - targetCorrespondingSourceObject: {fileID: 5344747820333569195, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1185205780766358899}
+    - targetCorrespondingSourceObject: {fileID: -562630261528133826, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6680745709746943215}
+    - targetCorrespondingSourceObject: {fileID: -562630261528133826, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1421019868852529908}
+    - targetCorrespondingSourceObject: {fileID: 7547169208358973756, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5487764527925882272}
+    - targetCorrespondingSourceObject: {fileID: 7547169208358973756, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3701930326140551428}
+    - targetCorrespondingSourceObject: {fileID: -7447239833946419102, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 166415610959646360}
+    - targetCorrespondingSourceObject: {fileID: -7447239833946419102, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 625057879666011804}
+    - targetCorrespondingSourceObject: {fileID: -4373813369943433140, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5132635502704005508}
+    - targetCorrespondingSourceObject: {fileID: -4373813369943433140, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1703055881290856156}
+    - targetCorrespondingSourceObject: {fileID: -6061334808742192299, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2720304761836260873}
+    - targetCorrespondingSourceObject: {fileID: -6061334808742192299, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3446458783293274136}
+  m_SourcePrefab: {fileID: 100100000, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!1 &248742192504406547 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8258466855068972492, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &6830517390576553562
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 248742192504406547}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6360384865556782114, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &3421429993785001049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 248742192504406547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Liver
+  description: 'The liver is a large organ in your upper abdomen. It makes bile to
+    help digest fats, stores energy, and cleans toxins from the blood.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &709704723923683553 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -562630261528133826, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &6680745709746943215
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709704723923683553}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6458506446222688782, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &1421019868852529908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 709704723923683553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Submandibular Glands
+  description: The submandibular glands are a pair of glands situated on the floor
+    of the mouth below the lower jaw. They are one of the three pairs of glands that
+    produce saliva.
+  highlightMaterial: {fileID: 0}
+--- !u!1 &1027287894225240072 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -24230452667385897, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &1145811608176171619
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1027287894225240072}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6854247959288453765, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &1916605873844557760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1027287894225240072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Anus
+  description: ' The anus is the opening at the end of the digestive tract where
+    waste leaves the body.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &1177123966580806337 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7042994778140337438, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &1067230576004972793
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1177123966580806337}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4142974107704458870, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &9173963746299667839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1177123966580806337}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Ascending Colon
+  description: It is located in the digestive tract between the end of the small
+    intestine and the second part of the colon, the transverse colon. It is also
+    sometimes called the right colon.
+  highlightMaterial: {fileID: 0}
+--- !u!1 &1825272887294625507 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7547169208358973756, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5487764527925882272
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1825272887294625507}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8998915402303693396, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &3701930326140551428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1825272887294625507}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Teeth
+  description: 'Teeth are primarily responsible for the mechanical breakdown of food
+    through a process called mastication (chewing). '
+  highlightMaterial: {fileID: 0}
+--- !u!1 &1953474855501356694 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7706891971482708297, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &7511268807505021973
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1953474855501356694}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -550188484420753941, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &6745139275753148093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1953474855501356694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Pharynx
+  description: 'Is a muscular tube in the middle of your neck. It helps you to breathe
+    and digest food. '
+  highlightMaterial: {fileID: 0}
+--- !u!1 &2555206806874107505 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5953100513279842734, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &7812764481687062413
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2555206806874107505}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2412717616082172846, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &5933180081951579088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2555206806874107505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Appendix
+  description: 'The appendix is a small tube attached to the large intestine.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &2855398988277032926 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6217263463234441217, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &501722098806441685
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2855398988277032926}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -8444131855704565326, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &6274227496312236323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2855398988277032926}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Descending Colon
+  description: The descending colon is a section of the large intestine that passes
+    downward.
+  highlightMaterial: {fileID: 0}
+--- !u!1 &3059491886240901865 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6601500543465397558, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &3397206358243827091
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3059491886240901865}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -7711439573253241829, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &6889495785655546763
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3059491886240901865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Gingiva
+  description: 'The gingiva, or gums, are the soft tissue that surrounds and protects
+    the teeth. They help keep teeth stable and healthy.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &3511991442643573628 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -4515601957944890205, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &4560075304771320588
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3511991442643573628}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5431268588672265625, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &2853236529876524802
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3511991442643573628}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Esophagus
+  description: 'The esophagus is the muscular tube that carries food and liquids
+    from your throat to your stomach.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &3649417100221699987 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -4373813369943433140, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5132635502704005508
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3649417100221699987}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3724214433947750735, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &1703055881290856156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3649417100221699987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Transverse Colon
+  description: 'The transverse colon is the longest and most mobile part of the colon,
+    measuring approximately 50 cm in length. '
+  highlightMaterial: {fileID: 0}
+--- !u!1 &4306595449929671540 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5344747820333569195, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &1152078435461673519
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4306595449929671540}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6563529508878550622, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &1185205780766358899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4306595449929671540}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Sublingual Glands
+  description: 'The sublingual glands are the smallest salivary glands located under
+    the tongue, playing a crucial role in the digestive system. '
+  highlightMaterial: {fileID: 0}
+--- !u!1 &5987644555236441110 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2517548005174987721, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &6984201591541630745
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5987644555236441110}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -3008246292707459220, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &7929614987049474812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5987644555236441110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Stomach
+  description: 'The stomach is a muscular sac that mixes and breaks down food with
+    acids and digestive enzymes.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &6487877776550374538 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -6061334808742192299, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &2720304761836260873
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6487877776550374538}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4299632535070794302, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &3446458783293274136
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6487877776550374538}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Uvula
+  description: 'The uvula is the small, soft tissue that hangs at the back of your
+    throat. It helps prevent food from entering the nasal cavity while swallowing.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &6530764892609878360 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3119220465844039303, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &3153473980174497146
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6530764892609878360}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -3888948910413747157, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &8966669950774459053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6530764892609878360}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Mesocolon
+  description: 'The mesocolon is a fold of tissue that holds parts of the large intestine
+    in place and contains blood vessels that supply the intestine.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &6664617167413410457 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3284593546035514694, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &2340573666759483209
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6664617167413410457}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6799813864800982216, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &680649512260435610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6664617167413410457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Pancreas
+  description: 'The pancreas is a gland behind the stomach. It makes enzymes that
+    help digest food and hormones like insulin that regulate blood sugar.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &6866924246819728490 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3360940233925155765, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &3882048157046639590
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6866924246819728490}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 774580413790935289, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &4803494848991715440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6866924246819728490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Gallbladder
+  description: The gallbladder is a small organ under the liver. It stores and releases
+    bile to help digest fats.
+  highlightMaterial: {fileID: 0}
+--- !u!1 &7162148118540711560 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1336810056385053015, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &9072627452562343460
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7162148118540711560}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5804162471821485500, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &8340340411766327274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7162148118540711560}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Epiglottis
+  description: The epiglottis is a flap of tissue at the entrance of the windpipe.
+    It closes over the airway when you swallow to prevent food from going into your
+    lungs.
+  highlightMaterial: {fileID: 0}
+--- !u!1 &7492350556503982533 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7632916032536480230, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &2602534633760356378
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7492350556503982533}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1873115011862927238, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &1222350945119564319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7492350556503982533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Small Intestine
+  description: 'The small intestine is a long, coiled tube where most digestion and
+    nutrient absorption happen.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &7588095578817800125 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7447239833946419102, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &166415610959646360
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7588095578817800125}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5657891690349177999, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &625057879666011804
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7588095578817800125}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Tongue
+  description: ' The tongue is a muscular organ in your mouth. It helps move food
+    while chewing, assists with swallowing, and is important for tasting and speaking.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &9146491865103509514 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1082728173825105877, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+  m_PrefabInstance: {fileID: 8207883359978371039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &8264578600654021228
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9146491865103509514}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2979146110132358237, guid: 66b66ef116aeb004694505b731a1900f, type: 3}
+--- !u!114 &7543191099655483443
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9146491865103509514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Sigmoid Colon
+  description: 'The sigmoid colon is located at the end of the large intestine, connecting
+    the descending colon to the rectum. '
+  highlightMaterial: {fileID: 0}

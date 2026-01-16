@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "534913559355",
+    "firebase_url": "https://humananatomyiam-default-rtdb.firebaseio.com",
+    "project_id": "humananatomyiam",
+    "storage_bucket": "humananatomyiam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534913559355:android:9790609aea54d94306651e",
+        "android_client_info": {
+          "package_name": "com.company.IAM"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArDgcFTN54NvQG-S3_l5KG6WQoQN3gR7k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534913559355:android:e61e568eb096ff8f06651e",
+        "android_client_info": {
+          "package_name": "com.vuforia.engine.VuforiaEngine"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArDgcFTN54NvQG-S3_l5KG6WQoQN3gR7k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

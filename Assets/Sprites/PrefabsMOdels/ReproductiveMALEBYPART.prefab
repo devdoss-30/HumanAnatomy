@@ -1,0 +1,617 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &901335270881845547
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -117.56532
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 72.12653
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      propertyPath: m_Name
+      value: ReproductiveMALEBYPART
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -24230452667385897, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5484354170321752106}
+    - targetCorrespondingSourceObject: {fileID: -24230452667385897, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5693368759285926760}
+    - targetCorrespondingSourceObject: {fileID: 7129155746842543329, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4300018505320023030}
+    - targetCorrespondingSourceObject: {fileID: 7129155746842543329, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8512961588014874891}
+    - targetCorrespondingSourceObject: {fileID: 9089170232626058064, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6029727819277715538}
+    - targetCorrespondingSourceObject: {fileID: 9089170232626058064, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1426353357761312709}
+    - targetCorrespondingSourceObject: {fileID: 6515504352351945183, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4330838168546650877}
+    - targetCorrespondingSourceObject: {fileID: 6515504352351945183, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2156236340292666546}
+    - targetCorrespondingSourceObject: {fileID: 4884400628125613695, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1951925414357749621}
+    - targetCorrespondingSourceObject: {fileID: 4884400628125613695, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6404874346501104491}
+    - targetCorrespondingSourceObject: {fileID: -8663100262570653253, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5283762630513715469}
+    - targetCorrespondingSourceObject: {fileID: -8663100262570653253, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6940070059691087596}
+    - targetCorrespondingSourceObject: {fileID: 4936203402941685391, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5819680842037432768}
+    - targetCorrespondingSourceObject: {fileID: 4936203402941685391, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2805716174801048254}
+    - targetCorrespondingSourceObject: {fileID: 4997562224119756390, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3918231800981983294}
+    - targetCorrespondingSourceObject: {fileID: 4997562224119756390, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6533560792316819801}
+    - targetCorrespondingSourceObject: {fileID: -6299276735734319393, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5364550127185028485}
+    - targetCorrespondingSourceObject: {fileID: -6299276735734319393, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7510158244081193860}
+    - targetCorrespondingSourceObject: {fileID: -5117536559697019849, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5625162234644465856}
+    - targetCorrespondingSourceObject: {fileID: -5117536559697019849, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9159186208158886697}
+    - targetCorrespondingSourceObject: {fileID: -8336750525440510651, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2014657015566873832}
+    - targetCorrespondingSourceObject: {fileID: -8336750525440510651, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2651518911114659254}
+  m_SourcePrefab: {fileID: 100100000, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!1 &58483257194337390 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8336750525440510651, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &2014657015566873832
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 58483257194337390}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6332528595902374654, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &2651518911114659254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 58483257194337390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Vas Deferens
+  description: 'The vas deferens is a tube that carries sperm from the epididymis
+    to the urethra during ejaculation.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &811865721906882704 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8663100262570653253, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5283762630513715469
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 811865721906882704}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2095475452655440390, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &6940070059691087596
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 811865721906882704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Rectum
+  description: 'The rectum is the last part of the large intestine. It stores waste
+    until the body is ready to eliminate it.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &2600360978392356852 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -6299276735734319393, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5364550127185028485
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2600360978392356852}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 8108530321204666172, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &7510158244081193860
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2600360978392356852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Urethra
+  description: 'The urethra is the tube that carries urine out of the body. In males,
+    it also carries semen, making it part of both the urinary and reproductive systems.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &3781040424208981276 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5117536559697019849, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5625162234644465856
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3781040424208981276}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3278874041468013337, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &9159186208158886697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3781040424208981276}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Urinary Bladder
+  description: "The bladder is a balloon-like organ that stores urine until it is
+    ready to leave the body. It stretches as it fills and signals when it\u2019s
+    time to go to the bathroom.\r\n"
+  highlightMaterial: {fileID: 0}
+--- !u!1 &5188926808851529636 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4936203402941685391, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5819680842037432768
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5188926808851529636}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 5483651896848643473, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &2805716174801048254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5188926808851529636}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Seminal Gland
+  description: 'The seminal gland produces fluid that nourishes the sperm and helps
+    them move. This fluid is part of the semen.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &5321222836627494733 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4997562224119756390, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &3918231800981983294
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5321222836627494733}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3209982606812265058, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &6533560792316819801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5321222836627494733}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Testes
+  description: 'The testes are organs that make sperm, the male reproductive cells,
+    and male hormones like testosterone.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &5713607609671376724 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4884400628125613695, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &1951925414357749621
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5713607609671376724}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5870532112223879119, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &6404874346501104491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5713607609671376724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Prostate Gland
+  description: ' The prostate gland adds more fluid to semen and helps push it through
+    the urethra during ejaculation.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &6262702883251314932 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6515504352351945183, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &4330838168546650877
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6262702883251314932}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6560264699204876662, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &2156236340292666546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6262702883251314932}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Penis
+  description: 'The penis is the external organ that carries urine and semen out
+    of the body. It also plays a role in reproduction.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &7957287448953578954 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7129155746842543329, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &4300018505320023030
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7957287448953578954}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6803332666843485312, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &8512961588014874891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7957287448953578954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Ejaculatory Duct
+  description: 'The ejaculatory duct is the passage where sperm mix with fluids from
+    glands to form semen, which can then leave the body.
+
+'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &8259909085106434683 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9089170232626058064, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &6029727819277715538
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8259909085106434683}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 3526638108505829662, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &1426353357761312709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8259909085106434683}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Epididymis
+  description: ' The epididymis is a coiled tube on top of each testis where sperm
+    mature and are stored until they are ready to leave the body.'
+  highlightMaterial: {fileID: 0}
+--- !u!1 &8298943545498277628 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -24230452667385897, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+  m_PrefabInstance: {fileID: 901335270881845547}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5484354170321752106
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8298943545498277628}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6854247959288453765, guid: 03c128006d7081b4c837bdefa38bb3a6, type: 3}
+--- !u!114 &5693368759285926760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8298943545498277628}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ba3acc73e63f4d9da7afdf5fd4da1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PartClick
+  partName: Anus
+  description: 'The anus is the opening at the end of the digestive tract where waste
+    leaves the body. It is the final part of the digestive system.
+
+'
+  highlightMaterial: {fileID: 0}

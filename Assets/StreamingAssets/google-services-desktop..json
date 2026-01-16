@@ -1,0 +1,24 @@
+{
+  "project_info": {
+    "project_number": "534913559355",
+    "firebase_url": "https://humananatomyiam-default-rtdb.firebaseio.com",
+    "project_id": "humananatomyiam",
+    "storage_bucket": "humananatomyiam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534913559355:desktop:abc123xyz987654321",
+        "android_client_info": {
+          "package_name": "com.unity.editor.desktop"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyArDgcFTN54NvQG-S3_l5KG6WQoQN3gR7k"
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}

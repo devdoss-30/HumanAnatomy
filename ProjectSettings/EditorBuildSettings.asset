@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/LogInScene.unity
+    guid: 5903f1ebe2e6c7d47b0fed73fe25b0ef
+  - enabled: 1
+    path: Assets/Scenes/AR.unity
+    guid: 4755b35b590504809a7525fd2109c2e2
+  - enabled: 1
+    path: Assets/Scenes/LogInScene.unity
+    guid: 5903f1ebe2e6c7d47b0fed73fe25b0ef
+  - enabled: 0
+    path: Assets/Scenes/ChangePasswordScene.unity
+    guid: c655d9a1b2ddecc43bc9cc93d94341cb
+  - enabled: 0
+    path: Assets/Scenes/HomeScreen.unity
+    guid: 8571951f3ef55464d8f178f7e194c979
+  - enabled: 1
+    path: Assets/Scenes/Modules/AppendicularModule.unity
+    guid: f1541f37815fdc142b05a003a854d162
+  - enabled: 1
+    path: Assets/Scenes/Modules/ArmsAndLegsModule.unity
+    guid: 8cd13ac3d27a15d4aaea0aa4ad0f4522
+  - enabled: 1
+    path: Assets/Scenes/Modules/BloodCellsModule.unity
+    guid: 55908f4c58b96744ba340574add8659a
+  - enabled: 1
+    path: Assets/Scenes/Modules/ChestBonesModule.unity
+    guid: 18c02614ae5c6bf48af71625281c0166
+  - enabled: 1
+    path: Assets/Scenes/Modules/ChestMuscularModule.unity
+    guid: 8b8b87341a4854f4c86d3718629a00f0
+  - enabled: 1
+    path: Assets/Scenes/Modules/CirculatoryModule.unity
+    guid: 66798ef3fa1876947a524dd2a53a80a0
+  - enabled: 1
+    path: Assets/Scenes/Modules/DigestiveModule.unity
+    guid: 6bb0b566ccdf2de409f4e22cf4564ed2
+  - enabled: 1
+    path: Assets/Scenes/Modules/JointsModule.unity
+    guid: 425da604106fd1d46a56d1337b944f29
+  - enabled: 1
+    path: Assets/Scenes/Modules/ReproFemaleModule.unity
+    guid: 2c12f3b2d76029f4f90ed0d058d16034
+  - enabled: 1
+    path: Assets/Scenes/Modules/ReproMaleModule.unity
+    guid: 71c7508f6161ffe4bac051509da102e5
+  - enabled: 1
+    path: Assets/Scenes/Modules/RespiratoryModule.unity
+    guid: 5fc387845615562478eef661547f12e0
+  - enabled: 1
+    path: Assets/Scenes/Modules/SkullModule.unity
+    guid: 556a05e73c6b3634ba6c1c8af47b7914
+  - enabled: 1
+    path: Assets/Scenes/Modules/SpineModule.unity
+    guid: 2ced3d14ea946d240b40123181c0c29a
+  - enabled: 1
+    path: Assets/Scenes/Layers/CirculatoryScene.unity
+    guid: 71a12201470d59440b7e97cccaec598e
+  - enabled: 1
+    path: Assets/Scenes/Layers/DigestiveScene.unity
+    guid: 94240cada76f6ba44ada6462bf6671ed
+  - enabled: 0
+    path: Assets/Scenes/Layers/LayersMenu.unity
+    guid: 401f262c17911454c9e3005bb8e0e795
+  - enabled: 1
+    path: Assets/Scenes/Layers/MuscularScene.unity
+    guid: 4d7b4b4693b7d4046b2c8987b95a1535
+  - enabled: 1
+    path: Assets/Scenes/Layers/ReproFemaleScene.unity
+    guid: cf3b7f283b13a1944a89430f410aba7f
+  - enabled: 1
+    path: Assets/Scenes/Layers/ReproMaleScene.unity
+    guid: 73f84d22cdddb2541a8d28e4be0fc7b8
+  - enabled: 0
+    path: Assets/Scenes/Layers/RespiratoryScene.unity
+    guid: 1a022daf46836da49a44339b785df8ad
+  - enabled: 0
+    path: Assets/Scenes/Layers/SkeletalScene.unity
+    guid: a61060902f884e9438e3de22d370da27
+  - enabled: 0
+    path: Assets/Scenes/Menu/Help.unity
+    guid: a5a9cf81c09e4234f800a0b7df771423
+  - enabled: 0
+    path: Assets/Scenes/Menu/Module.unity
+    guid: c445f7ffe5c13d544a25196fbd21cf5e
+  - enabled: 0
+    path: Assets/Scenes/Menu/QuizMenu.unity
+    guid: 6ed826377ebd5c54681880e3551bfc8c
+  - enabled: 0
+    path: Assets/Scenes/Menu/QuizScene.unity
+    guid: 220529b41a9dc1a4bbfab8e05d6f17bf
+  - enabled: 0
+    path: Assets/Scenes/Menu/Settings.unity
+    guid: 347ace70a27cc0a4b9de29c10928301a
+  - enabled: 0
+    path: Assets/Scenes/Menu/User.unity
+    guid: 7cb37942349cd13468a4564a2fb7d85d
+  - enabled: 1
+    path: Assets/Scenes/ChangePassword.unity
+    guid: 0c5ea98957214204691260ab2e55879a
+  - enabled: 0
+    path: Assets/Scenes/Main.unity
+    guid: 456cb6f518e27694989d2aef876d8bbe
+  - enabled: 0
+    path: Assets/Scenes/MainScene.unity
+    guid: 0c4d1a9d5ffb6bc46a0fc9305e36738d
+  - enabled: 1
+    path: Assets/Scenes/MainMenuScene.unity
+    guid: b2c47c3acb8347a47943dddf7332d23f
+  - enabled: 1
+    path: Assets/Scenes/Menu/HelpScene.unity
+    guid: d70282c6bee1fff448eca52ff2ea2538
+  - enabled: 1
+    path: Assets/Scenes/Menu/ModuleScene.unity
+    guid: 62929a02911349c429f2ead53a3c6d31
+  - enabled: 1
+    path: Assets/Scenes/Menu/QuizMenuScene.unity
+    guid: 1c2bc3c352a6f464085733db0d9dea73
+  - enabled: 1
+    path: Assets/Scenes/Menu/QuizScenee.unity
+    guid: cff10ffcbd4e50947bc46fa3648b1356
+  - enabled: 1
+    path: Assets/Scenes/Menu/SettingsScene.unity
+    guid: 68ca552c6a3fae140b1779ec55f7f6da
+  - enabled: 1
+    path: Assets/Scenes/Menu/UserSettings.unity
+    guid: 9def8e1a3a46f724d9be2b2d01fe8238
+  - enabled: 1
+    path: Assets/Scenes/Layers/SkeletalLayerScene.unity
+    guid: a9bb9ec51f48c7a42aa790777e37e563
+  - enabled: 1
+    path: Assets/Scenes/Layers/LayersMenuScene.unity
+    guid: 17ff35791887fb24ca0e28472e7ec630
+  - enabled: 1
+    path: Assets/Scenes/Layers/RespiratoryLayerScene.unity
+    guid: 3f531df5aa8d7e7459a8f2ba71d50120
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 6ee72d15cf39dd748a13eac57397b9af, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 0465d33c6aee55f44b0237db8b0e0259, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 53f491440a42b1b49848fd47d2c764bf, type: 2}
+    com.unity.xr.magicleap.magic_leap_settings: {fileID: 11400000, guid: 0b53a025a635a4393ba0b49822242280, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 3fd4fc0127790db4bae83f7b77da8d45, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: b07c4ba7650be4c25b3d0c497e7e2bb8, type: 2}
+  m_UseUCBPForAssetBundles: 0
